@@ -1,0 +1,24 @@
+
+@import "tailwindcss";
+
+:root{
+  color: white;
+}
+body{
+  @apply bg-gray-900 font-body;
+}
+
+::selection{
+  background-color: yellow;
+  color: black;
+}
+
+@theme{
+  --font-fancy: "Old Standard TT", serif;
+  --font-body: "Roboto", sans-serif;
+  --font-display: "Exo 2", serif;
+
+  --color-accent: oklch(0.905 0.182 98.111);
+  --color-secondary-text: oklch(0.707 0.022 261.325);
+  --color-accent-hover: oklch(0.945 0.129 101.54);
+}
